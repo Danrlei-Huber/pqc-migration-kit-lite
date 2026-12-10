@@ -1,0 +1,57 @@
+\begin{table}[H]
+\centering
+\caption{Tempo de emissão de um certificado de entidade final (ms, 3000 execuções em 3 processos)}
+\label{tab:res:tempo-emissao}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Par} & \multicolumn{2}{c}{\textbf{Clássico}} & \multicolumn{2}{c}{\textbf{Híbrido}} & \textbf{Razão} \\
+ & média & d.p. & média & d.p. & \\
+\midrule
+\gls{ecdsa} P-256 + \gls{mldsa}-44 & 0,231 & 0,150 & 0,726 & 0,296 & 3,14$\times$ \\
+\gls{ecdsa} P-384 + \gls{mldsa}-65 & 0,256 & 0,040 & 0,807 & 0,374 & 3,15$\times$ \\
+\gls{ecdsa} P-521 + \gls{mldsa}-87 & 0,485 & 0,149 & 1,161 & 0,363 & 2,39$\times$ \\
+\gls{rsa}-2048 + \gls{mldsa}-44 & 0,911 & 0,069 & 1,270 & 0,210 & 1,39$\times$ \\
+\gls{rsa}-3072 + \gls{mldsa}-65 & 2,435 & 0,140 & 2,977 & 0,344 & 1,22$\times$ \\
+\bottomrule
+\end{tabular}
+\fonte{Elaborado pelo autor}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Tempo de validação da cadeia raiz, intermediária e entidade final (ms, 3000 execuções em 3 processos)}
+\label{tab:res:tempo-validacao}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Par} & \multicolumn{2}{c}{\textbf{Clássico}} & \multicolumn{2}{c}{\textbf{Híbrido}} & \textbf{Razão} \\
+ & média & d.p. & média & d.p. & \\
+\midrule
+\gls{ecdsa} P-256 + \gls{mldsa}-44 & 0,185 & 0,079 & 0,627 & 0,157 & 3,39$\times$ \\
+\gls{ecdsa} P-384 + \gls{mldsa}-65 & 0,528 & 0,180 & 1,135 & 0,254 & 2,15$\times$ \\
+\gls{ecdsa} P-521 + \gls{mldsa}-87 & 1,104 & 0,200 & 1,970 & 0,231 & 1,78$\times$ \\
+\gls{rsa}-2048 + \gls{mldsa}-44 & 0,093 & 0,024 & 0,481 & 0,104 & 5,17$\times$ \\
+\gls{rsa}-3072 + \gls{mldsa}-65 & 0,141 & 0,038 & 0,684 & 0,105 & 4,86$\times$ \\
+\bottomrule
+\end{tabular}
+\fonte{Elaborado pelo autor}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Tempo de geração do par de chaves do sujeito (ms, 900 execuções em 3 processos)}
+\label{tab:res:tempo-chaves}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Par} & \multicolumn{2}{c}{\textbf{Clássico}} & \multicolumn{2}{c}{\textbf{Híbrido}} & \textbf{Razão} \\
+ & média & d.p. & média & d.p. & \\
+\midrule
+\gls{ecdsa} P-256 + \gls{mldsa}-44 & 0,1 & 0,0 & 0,2 & 0,1 & 2,30$\times$ \\
+\gls{ecdsa} P-384 + \gls{mldsa}-65 & 0,2 & 0,1 & 0,3 & 0,2 & 1,78$\times$ \\
+\gls{ecdsa} P-521 + \gls{mldsa}-87 & 0,4 & 0,0 & 0,6 & 0,1 & 1,51$\times$ \\
+\gls{rsa}-2048 + \gls{mldsa}-44 & 116,4 & 71,0 & 119,9 & 73,2 & 1,03$\times$ \\
+\gls{rsa}-3072 + \gls{mldsa}-65 & 430,6 & 277,1 & 440,0 & 281,1 & 1,02$\times$ \\
+\bottomrule
+\end{tabular}
+\fonte{Elaborado pelo autor}
+\end{table}
+

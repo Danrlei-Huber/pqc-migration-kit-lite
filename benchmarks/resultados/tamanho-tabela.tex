@@ -1,0 +1,67 @@
+\begin{table}[H]
+\centering
+\caption{Tamanho dos certificados em DER (bytes, média de 200 emissões)}
+\label{tab:res:tamanho-certificados}
+\begin{tabular}{llrrr}
+\toprule
+\textbf{Par} & \textbf{Certificado} & \textbf{Clássico} & \textbf{Híbrido} & \textbf{Razão} \\
+\midrule
+ECDSA P-256 + ML-DSA-44 & Raiz & 459 & 4270 & 9.3$\times$ \\
+ & Intermediária & 545 & 4354 & 8.0$\times$ \\
+ & Entidade final & 618 & 4427 & 7.2$\times$ \\
+\midrule
+ECDSA P-384 + ML-DSA-65 & Raiz & 521 & 5860 & 11.3$\times$ \\
+ & Intermediária & 606 & 5944 & 9.8$\times$ \\
+ & Entidade final & 679 & 6017 & 8.9$\times$ \\
+\midrule
+ECDSA P-521 + ML-DSA-87 & Raiz & 595 & 7893 & 13.3$\times$ \\
+ & Intermediária & 680 & 7977 & 11.7$\times$ \\
+ & Entidade final & 753 & 8050 & 10.7$\times$ \\
+\midrule
+RSA-2048 + ML-DSA-44 & Raiz & 856 & 4667 & 5.5$\times$ \\
+ & Intermediária & 941 & 4750 & 5.0$\times$ \\
+ & Entidade final & 1014 & 4823 & 4.8$\times$ \\
+\midrule
+RSA-3072 + ML-DSA-65 & Raiz & 1112 & 6452 & 5.8$\times$ \\
+ & Intermediária & 1197 & 6535 & 5.5$\times$ \\
+ & Entidade final & 1270 & 6608 & 5.2$\times$ \\
+\bottomrule
+\end{tabular}
+\fonte{Elaborado pelo autor}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Composição do certificado de entidade final híbrido (bytes)}
+\label{tab:res:tamanho-composicao}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Par} & \textbf{Chave clássica} & \textbf{Assin. clássica} & \texttt{altSPKI} & \texttt{altSigAlg} & \texttt{altSigValue} \\
+\midrule
+ECDSA P-256 + ML-DSA-44 & 91 & 71 & 1347 & 22 & 2438 \\
+ECDSA P-384 + ML-DSA-65 & 120 & 103 & 1987 & 22 & 3327 \\
+ECDSA P-521 + ML-DSA-87 & 158 & 138 & 2627 & 22 & 4645 \\
+RSA-2048 + ML-DSA-44 & 294 & 256 & 1347 & 22 & 2438 \\
+RSA-3072 + ML-DSA-65 & 422 & 384 & 1987 & 22 & 3327 \\
+\bottomrule
+\end{tabular}
+\fonte{Elaborado pelo autor}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Cadeia enviada pelo servidor TLS (entidade final + intermediária, bytes)}
+\label{tab:res:tamanho-cadeia}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Par} & \textbf{Clássico} & \textbf{Híbrido} & \textbf{Híbrido / janela inicial} \\
+\midrule
+ECDSA P-256 + ML-DSA-44 & 1163 & 8781 & 60\% \\
+ECDSA P-384 + ML-DSA-65 & 1285 & 11961 & 82\% \\
+ECDSA P-521 + ML-DSA-87 & 1434 & 16026 & 110\% \\
+RSA-2048 + ML-DSA-44 & 1955 & 9573 & 66\% \\
+RSA-3072 + ML-DSA-65 & 2467 & 13143 & 90\% \\
+\bottomrule
+\end{tabular}
+\fonte{Elaborado pelo autor. Janela inicial: 10 segmentos de 1460 bytes (RFC 6928).}
+\end{table}

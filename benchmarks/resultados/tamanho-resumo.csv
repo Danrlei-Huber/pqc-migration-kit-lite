@@ -1,0 +1,261 @@
+par,modo,certificado,metrica,media_bytes,min_bytes,max_bytes,amostras
+"ECDSA P-256 + ML-DSA-44",classico,raiz,der,459.5,458,461,200
+"ECDSA P-256 + ML-DSA-44",classico,raiz,pem,678.0,676,680,200
+"ECDSA P-256 + ML-DSA-44",classico,raiz,tbs,369.5,368,370,200
+"ECDSA P-256 + ML-DSA-44",classico,raiz,spki_classica,91.0,91,91,200
+"ECDSA P-256 + ML-DSA-44",classico,raiz,assinatura_classica,71.0,70,72,200
+"ECDSA P-256 + ML-DSA-44",classico,raiz,ext_alt_spki,0.0,0,0,200
+"ECDSA P-256 + ML-DSA-44",classico,raiz,ext_alt_alg,0.0,0,0,200
+"ECDSA P-256 + ML-DSA-44",classico,raiz,ext_alt_assinatura,0.0,0,0,200
+"ECDSA P-256 + ML-DSA-44",classico,intermediaria,der,544.9,543,547,200
+"ECDSA P-256 + ML-DSA-44",classico,intermediaria,pem,793.9,790,798,200
+"ECDSA P-256 + ML-DSA-44",classico,intermediaria,tbs,455.0,453,456,200
+"ECDSA P-256 + ML-DSA-44",classico,intermediaria,spki_classica,91.0,91,91,200
+"ECDSA P-256 + ML-DSA-44",classico,intermediaria,assinatura_classica,70.9,70,72,200
+"ECDSA P-256 + ML-DSA-44",classico,intermediaria,ext_alt_spki,0.0,0,0,200
+"ECDSA P-256 + ML-DSA-44",classico,intermediaria,ext_alt_alg,0.0,0,0,200
+"ECDSA P-256 + ML-DSA-44",classico,intermediaria,ext_alt_assinatura,0.0,0,0,200
+"ECDSA P-256 + ML-DSA-44",classico,folha,der,617.9,615,620,200
+"ECDSA P-256 + ML-DSA-44",classico,folha,pem,892.0,887,895,200
+"ECDSA P-256 + ML-DSA-44",classico,folha,tbs,528.0,526,529,200
+"ECDSA P-256 + ML-DSA-44",classico,folha,spki_classica,91.0,91,91,200
+"ECDSA P-256 + ML-DSA-44",classico,folha,assinatura_classica,70.9,70,72,200
+"ECDSA P-256 + ML-DSA-44",classico,folha,ext_alt_spki,0.0,0,0,200
+"ECDSA P-256 + ML-DSA-44",classico,folha,ext_alt_alg,0.0,0,0,200
+"ECDSA P-256 + ML-DSA-44",classico,folha,ext_alt_assinatura,0.0,0,0,200
+"ECDSA P-256 + ML-DSA-44",classico,cadeia_tls,der,1162.8,1159,1166,200
+"ECDSA P-256 + ML-DSA-44",classico,cadeia_completa,der,1622.2,1617,1627,200
+"ECDSA P-256 + ML-DSA-44",hibrido,raiz,der,4270.4,4269,4272,200
+"ECDSA P-256 + ML-DSA-44",hibrido,raiz,pem,5838.4,5835,5839,200
+"ECDSA P-256 + ML-DSA-44",hibrido,raiz,tbs,4180.5,4180,4181,200
+"ECDSA P-256 + ML-DSA-44",hibrido,raiz,spki_classica,91.0,91,91,200
+"ECDSA P-256 + ML-DSA-44",hibrido,raiz,assinatura_classica,70.9,70,72,200
+"ECDSA P-256 + ML-DSA-44",hibrido,raiz,ext_alt_spki,1347.0,1347,1347,200
+"ECDSA P-256 + ML-DSA-44",hibrido,raiz,ext_alt_alg,22.0,22,22,200
+"ECDSA P-256 + ML-DSA-44",hibrido,raiz,ext_alt_assinatura,2438.0,2438,2438,200
+"ECDSA P-256 + ML-DSA-44",hibrido,intermediaria,der,4353.9,4352,4356,200
+"ECDSA P-256 + ML-DSA-44",hibrido,intermediaria,pem,5951.6,5949,5953,200
+"ECDSA P-256 + ML-DSA-44",hibrido,intermediaria,tbs,4264.0,4263,4265,200
+"ECDSA P-256 + ML-DSA-44",hibrido,intermediaria,spki_classica,91.0,91,91,200
+"ECDSA P-256 + ML-DSA-44",hibrido,intermediaria,assinatura_classica,70.9,70,72,200
+"ECDSA P-256 + ML-DSA-44",hibrido,intermediaria,ext_alt_spki,1347.0,1347,1347,200
+"ECDSA P-256 + ML-DSA-44",hibrido,intermediaria,ext_alt_alg,22.0,22,22,200
+"ECDSA P-256 + ML-DSA-44",hibrido,intermediaria,ext_alt_assinatura,2438.0,2438,2438,200
+"ECDSA P-256 + ML-DSA-44",hibrido,folha,der,4427.0,4425,4429,200
+"ECDSA P-256 + ML-DSA-44",hibrido,folha,pem,6050.9,6047,6055,200
+"ECDSA P-256 + ML-DSA-44",hibrido,folha,tbs,4337.0,4336,4338,200
+"ECDSA P-256 + ML-DSA-44",hibrido,folha,spki_classica,91.0,91,91,200
+"ECDSA P-256 + ML-DSA-44",hibrido,folha,assinatura_classica,71.0,70,72,200
+"ECDSA P-256 + ML-DSA-44",hibrido,folha,ext_alt_spki,1347.0,1347,1347,200
+"ECDSA P-256 + ML-DSA-44",hibrido,folha,ext_alt_alg,22.0,22,22,200
+"ECDSA P-256 + ML-DSA-44",hibrido,folha,ext_alt_assinatura,2438.0,2438,2438,200
+"ECDSA P-256 + ML-DSA-44",hibrido,cadeia_tls,der,8780.9,8777,8784,200
+"ECDSA P-256 + ML-DSA-44",hibrido,cadeia_completa,der,13051.3,13046,13056,200
+"ECDSA P-384 + ML-DSA-65",classico,raiz,der,520.6,519,522,200
+"ECDSA P-384 + ML-DSA-65",classico,raiz,pem,760.6,757,761,200
+"ECDSA P-384 + ML-DSA-65",classico,raiz,tbs,398.5,397,399,200
+"ECDSA P-384 + ML-DSA-65",classico,raiz,spki_classica,120.0,120,120,200
+"ECDSA P-384 + ML-DSA-65",classico,raiz,assinatura_classica,103.1,102,104,200
+"ECDSA P-384 + ML-DSA-65",classico,raiz,ext_alt_spki,0.0,0,0,200
+"ECDSA P-384 + ML-DSA-65",classico,raiz,ext_alt_alg,0.0,0,0,200
+"ECDSA P-384 + ML-DSA-65",classico,raiz,ext_alt_assinatura,0.0,0,0,200
+"ECDSA P-384 + ML-DSA-65",classico,intermediaria,der,606.2,604,608,200
+"ECDSA P-384 + ML-DSA-65",classico,intermediaria,pem,876.5,875,879,200
+"ECDSA P-384 + ML-DSA-65",classico,intermediaria,tbs,484.1,483,485,200
+"ECDSA P-384 + ML-DSA-65",classico,intermediaria,spki_classica,120.0,120,120,200
+"ECDSA P-384 + ML-DSA-65",classico,intermediaria,assinatura_classica,103.1,101,104,200
+"ECDSA P-384 + ML-DSA-65",classico,intermediaria,ext_alt_spki,0.0,0,0,200
+"ECDSA P-384 + ML-DSA-65",classico,intermediaria,ext_alt_alg,0.0,0,0,200
+"ECDSA P-384 + ML-DSA-65",classico,intermediaria,ext_alt_assinatura,0.0,0,0,200
+"ECDSA P-384 + ML-DSA-65",classico,folha,der,679.0,676,681,200
+"ECDSA P-384 + ML-DSA-65",classico,folha,pem,975.8,973,977,200
+"ECDSA P-384 + ML-DSA-65",classico,folha,tbs,557.0,555,558,200
+"ECDSA P-384 + ML-DSA-65",classico,folha,spki_classica,120.0,120,120,200
+"ECDSA P-384 + ML-DSA-65",classico,folha,assinatura_classica,103.0,102,104,200
+"ECDSA P-384 + ML-DSA-65",classico,folha,ext_alt_spki,0.0,0,0,200
+"ECDSA P-384 + ML-DSA-65",classico,folha,ext_alt_alg,0.0,0,0,200
+"ECDSA P-384 + ML-DSA-65",classico,folha,ext_alt_assinatura,0.0,0,0,200
+"ECDSA P-384 + ML-DSA-65",classico,cadeia_tls,der,1285.1,1281,1289,200
+"ECDSA P-384 + ML-DSA-65",classico,cadeia_completa,der,1805.7,1801,1811,200
+"ECDSA P-384 + ML-DSA-65",hibrido,raiz,der,5860.3,5858,5862,200
+"ECDSA P-384 + ML-DSA-65",hibrido,raiz,pem,7992.3,7989,7993,200
+"ECDSA P-384 + ML-DSA-65",hibrido,raiz,tbs,5738.4,5737,5739,200
+"ECDSA P-384 + ML-DSA-65",hibrido,raiz,spki_classica,120.0,120,120,200
+"ECDSA P-384 + ML-DSA-65",hibrido,raiz,assinatura_classica,102.9,102,104,200
+"ECDSA P-384 + ML-DSA-65",hibrido,raiz,ext_alt_spki,1987.0,1987,1987,200
+"ECDSA P-384 + ML-DSA-65",hibrido,raiz,ext_alt_alg,22.0,22,22,200
+"ECDSA P-384 + ML-DSA-65",hibrido,raiz,ext_alt_assinatura,3327.0,3327,3327,200
+"ECDSA P-384 + ML-DSA-65",hibrido,intermediaria,der,5943.9,5942,5946,200
+"ECDSA P-384 + ML-DSA-65",hibrido,intermediaria,pem,8104.7,8102,8106,200
+"ECDSA P-384 + ML-DSA-65",hibrido,intermediaria,tbs,5821.9,5821,5823,200
+"ECDSA P-384 + ML-DSA-65",hibrido,intermediaria,spki_classica,120.0,120,120,200
+"ECDSA P-384 + ML-DSA-65",hibrido,intermediaria,assinatura_classica,103.0,101,104,200
+"ECDSA P-384 + ML-DSA-65",hibrido,intermediaria,ext_alt_spki,1987.0,1987,1987,200
+"ECDSA P-384 + ML-DSA-65",hibrido,intermediaria,ext_alt_alg,22.0,22,22,200
+"ECDSA P-384 + ML-DSA-65",hibrido,intermediaria,ext_alt_assinatura,3327.0,3327,3327,200
+"ECDSA P-384 + ML-DSA-65",hibrido,folha,der,6017.0,6015,6019,200
+"ECDSA P-384 + ML-DSA-65",hibrido,folha,pem,8204.0,8200,8208,200
+"ECDSA P-384 + ML-DSA-65",hibrido,folha,tbs,5895.0,5894,5896,200
+"ECDSA P-384 + ML-DSA-65",hibrido,folha,spki_classica,120.0,120,120,200
+"ECDSA P-384 + ML-DSA-65",hibrido,folha,assinatura_classica,103.0,101,104,200
+"ECDSA P-384 + ML-DSA-65",hibrido,folha,ext_alt_spki,1987.0,1987,1987,200
+"ECDSA P-384 + ML-DSA-65",hibrido,folha,ext_alt_alg,22.0,22,22,200
+"ECDSA P-384 + ML-DSA-65",hibrido,folha,ext_alt_assinatura,3327.0,3327,3327,200
+"ECDSA P-384 + ML-DSA-65",hibrido,cadeia_tls,der,11960.9,11957,11965,200
+"ECDSA P-384 + ML-DSA-65",hibrido,cadeia_completa,der,17821.2,17816,17826,200
+"ECDSA P-521 + ML-DSA-87",classico,raiz,der,595.0,593,596,200
+"ECDSA P-521 + ML-DSA-87",classico,raiz,pem,862.0,859,863,200
+"ECDSA P-521 + ML-DSA-87",classico,raiz,tbs,436.5,436,437,200
+"ECDSA P-521 + ML-DSA-87",classico,raiz,spki_classica,158.0,158,158,200
+"ECDSA P-521 + ML-DSA-87",classico,raiz,assinatura_classica,138.5,137,139,200
+"ECDSA P-521 + ML-DSA-87",classico,raiz,ext_alt_spki,0.0,0,0,200
+"ECDSA P-521 + ML-DSA-87",classico,raiz,ext_alt_alg,0.0,0,0,200
+"ECDSA P-521 + ML-DSA-87",classico,raiz,ext_alt_assinatura,0.0,0,0,200
+"ECDSA P-521 + ML-DSA-87",classico,intermediaria,der,680.4,678,682,200
+"ECDSA P-521 + ML-DSA-87",classico,intermediaria,pem,977.4,973,981,200
+"ECDSA P-521 + ML-DSA-87",classico,intermediaria,tbs,521.9,520,523,200
+"ECDSA P-521 + ML-DSA-87",classico,intermediaria,spki_classica,158.0,158,158,200
+"ECDSA P-521 + ML-DSA-87",classico,intermediaria,assinatura_classica,138.4,137,139,200
+"ECDSA P-521 + ML-DSA-87",classico,intermediaria,ext_alt_spki,0.0,0,0,200
+"ECDSA P-521 + ML-DSA-87",classico,intermediaria,ext_alt_alg,0.0,0,0,200
+"ECDSA P-521 + ML-DSA-87",classico,intermediaria,ext_alt_assinatura,0.0,0,0,200
+"ECDSA P-521 + ML-DSA-87",classico,folha,der,753.4,751,755,200
+"ECDSA P-521 + ML-DSA-87",classico,folha,pem,1075.9,1074,1078,200
+"ECDSA P-521 + ML-DSA-87",classico,folha,tbs,594.9,593,596,200
+"ECDSA P-521 + ML-DSA-87",classico,folha,spki_classica,158.0,158,158,200
+"ECDSA P-521 + ML-DSA-87",classico,folha,assinatura_classica,138.5,137,139,200
+"ECDSA P-521 + ML-DSA-87",classico,folha,ext_alt_spki,0.0,0,0,200
+"ECDSA P-521 + ML-DSA-87",classico,folha,ext_alt_alg,0.0,0,0,200
+"ECDSA P-521 + ML-DSA-87",classico,folha,ext_alt_assinatura,0.0,0,0,200
+"ECDSA P-521 + ML-DSA-87",classico,cadeia_tls,der,1433.8,1430,1437,200
+"ECDSA P-521 + ML-DSA-87",classico,cadeia_completa,der,2028.7,2024,2033,200
+"ECDSA P-521 + ML-DSA-87",hibrido,raiz,der,7893.0,7891,7894,200
+"ECDSA P-521 + ML-DSA-87",hibrido,raiz,pem,10744.3,10743,10747,200
+"ECDSA P-521 + ML-DSA-87",hibrido,raiz,tbs,7734.6,7734,7735,200
+"ECDSA P-521 + ML-DSA-87",hibrido,raiz,spki_classica,158.0,158,158,200
+"ECDSA P-521 + ML-DSA-87",hibrido,raiz,assinatura_classica,138.4,137,139,200
+"ECDSA P-521 + ML-DSA-87",hibrido,raiz,ext_alt_spki,2627.0,2627,2627,200
+"ECDSA P-521 + ML-DSA-87",hibrido,raiz,ext_alt_alg,22.0,22,22,200
+"ECDSA P-521 + ML-DSA-87",hibrido,raiz,ext_alt_assinatura,4645.0,4645,4645,200
+"ECDSA P-521 + ML-DSA-87",hibrido,intermediaria,der,7976.6,7974,7978,200
+"ECDSA P-521 + ML-DSA-87",hibrido,intermediaria,pem,10857.6,10853,10861,200
+"ECDSA P-521 + ML-DSA-87",hibrido,intermediaria,tbs,7818.1,7817,7819,200
+"ECDSA P-521 + ML-DSA-87",hibrido,intermediaria,spki_classica,158.0,158,158,200
+"ECDSA P-521 + ML-DSA-87",hibrido,intermediaria,assinatura_classica,138.5,137,139,200
+"ECDSA P-521 + ML-DSA-87",hibrido,intermediaria,ext_alt_spki,2627.0,2627,2627,200
+"ECDSA P-521 + ML-DSA-87",hibrido,intermediaria,ext_alt_alg,22.0,22,22,200
+"ECDSA P-521 + ML-DSA-87",hibrido,intermediaria,ext_alt_assinatura,4645.0,4645,4645,200
+"ECDSA P-521 + ML-DSA-87",hibrido,folha,der,8049.5,8047,8051,200
+"ECDSA P-521 + ML-DSA-87",hibrido,folha,pem,10956.2,10954,10958,200
+"ECDSA P-521 + ML-DSA-87",hibrido,folha,tbs,7891.1,7889,7892,200
+"ECDSA P-521 + ML-DSA-87",hibrido,folha,spki_classica,158.0,158,158,200
+"ECDSA P-521 + ML-DSA-87",hibrido,folha,assinatura_classica,138.5,137,139,200
+"ECDSA P-521 + ML-DSA-87",hibrido,folha,ext_alt_spki,2627.0,2627,2627,200
+"ECDSA P-521 + ML-DSA-87",hibrido,folha,ext_alt_alg,22.0,22,22,200
+"ECDSA P-521 + ML-DSA-87",hibrido,folha,ext_alt_assinatura,4645.0,4645,4645,200
+"ECDSA P-521 + ML-DSA-87",hibrido,cadeia_tls,der,16026.1,16023,16029,200
+"ECDSA P-521 + ML-DSA-87",hibrido,cadeia_completa,der,23919.1,23915,23923,200
+"RSA-2048 + ML-DSA-44",classico,raiz,der,855.5,855,856,200
+"RSA-2048 + ML-DSA-44",classico,raiz,pem,1214.1,1212,1216,200
+"RSA-2048 + ML-DSA-44",classico,raiz,tbs,575.5,575,576,200
+"RSA-2048 + ML-DSA-44",classico,raiz,spki_classica,294.0,294,294,200
+"RSA-2048 + ML-DSA-44",classico,raiz,assinatura_classica,256.0,256,256,200
+"RSA-2048 + ML-DSA-44",classico,raiz,ext_alt_spki,0.0,0,0,200
+"RSA-2048 + ML-DSA-44",classico,raiz,ext_alt_alg,0.0,0,0,200
+"RSA-2048 + ML-DSA-44",classico,raiz,ext_alt_assinatura,0.0,0,0,200
+"RSA-2048 + ML-DSA-44",classico,intermediaria,der,941.0,940,942,200
+"RSA-2048 + ML-DSA-44",classico,intermediaria,pem,1330.0,1330,1330,200
+"RSA-2048 + ML-DSA-44",classico,intermediaria,tbs,661.0,660,662,200
+"RSA-2048 + ML-DSA-44",classico,intermediaria,spki_classica,294.0,294,294,200
+"RSA-2048 + ML-DSA-44",classico,intermediaria,assinatura_classica,256.0,256,256,200
+"RSA-2048 + ML-DSA-44",classico,intermediaria,ext_alt_spki,0.0,0,0,200
+"RSA-2048 + ML-DSA-44",classico,intermediaria,ext_alt_alg,0.0,0,0,200
+"RSA-2048 + ML-DSA-44",classico,intermediaria,ext_alt_assinatura,0.0,0,0,200
+"RSA-2048 + ML-DSA-44",classico,folha,der,1014.0,1012,1015,200
+"RSA-2048 + ML-DSA-44",classico,folha,pem,1429.1,1428,1432,200
+"RSA-2048 + ML-DSA-44",classico,folha,tbs,734.0,732,735,200
+"RSA-2048 + ML-DSA-44",classico,folha,spki_classica,294.0,294,294,200
+"RSA-2048 + ML-DSA-44",classico,folha,assinatura_classica,256.0,256,256,200
+"RSA-2048 + ML-DSA-44",classico,folha,ext_alt_spki,0.0,0,0,200
+"RSA-2048 + ML-DSA-44",classico,folha,ext_alt_alg,0.0,0,0,200
+"RSA-2048 + ML-DSA-44",classico,folha,ext_alt_assinatura,0.0,0,0,200
+"RSA-2048 + ML-DSA-44",classico,cadeia_tls,der,1955.0,1952,1957,200
+"RSA-2048 + ML-DSA-44",classico,cadeia_completa,der,2810.6,2807,2813,200
+"RSA-2048 + ML-DSA-44",hibrido,raiz,der,4666.5,4666,4667,200
+"RSA-2048 + ML-DSA-44",hibrido,raiz,pem,6376.0,6376,6376,200
+"RSA-2048 + ML-DSA-44",hibrido,raiz,tbs,4386.5,4386,4387,200
+"RSA-2048 + ML-DSA-44",hibrido,raiz,spki_classica,294.0,294,294,200
+"RSA-2048 + ML-DSA-44",hibrido,raiz,assinatura_classica,256.0,256,256,200
+"RSA-2048 + ML-DSA-44",hibrido,raiz,ext_alt_spki,1347.0,1347,1347,200
+"RSA-2048 + ML-DSA-44",hibrido,raiz,ext_alt_alg,22.0,22,22,200
+"RSA-2048 + ML-DSA-44",hibrido,raiz,ext_alt_assinatura,2438.0,2438,2438,200
+"RSA-2048 + ML-DSA-44",hibrido,intermediaria,der,4750.0,4749,4751,200
+"RSA-2048 + ML-DSA-44",hibrido,intermediaria,pem,6487.9,6485,6489,200
+"RSA-2048 + ML-DSA-44",hibrido,intermediaria,tbs,4470.0,4469,4471,200
+"RSA-2048 + ML-DSA-44",hibrido,intermediaria,spki_classica,294.0,294,294,200
+"RSA-2048 + ML-DSA-44",hibrido,intermediaria,assinatura_classica,256.0,256,256,200
+"RSA-2048 + ML-DSA-44",hibrido,intermediaria,ext_alt_spki,1347.0,1347,1347,200
+"RSA-2048 + ML-DSA-44",hibrido,intermediaria,ext_alt_alg,22.0,22,22,200
+"RSA-2048 + ML-DSA-44",hibrido,intermediaria,ext_alt_assinatura,2438.0,2438,2438,200
+"RSA-2048 + ML-DSA-44",hibrido,folha,der,4823.0,4822,4824,200
+"RSA-2048 + ML-DSA-44",hibrido,folha,pem,6587.0,6587,6587,200
+"RSA-2048 + ML-DSA-44",hibrido,folha,tbs,4543.0,4542,4544,200
+"RSA-2048 + ML-DSA-44",hibrido,folha,spki_classica,294.0,294,294,200
+"RSA-2048 + ML-DSA-44",hibrido,folha,assinatura_classica,256.0,256,256,200
+"RSA-2048 + ML-DSA-44",hibrido,folha,ext_alt_spki,1347.0,1347,1347,200
+"RSA-2048 + ML-DSA-44",hibrido,folha,ext_alt_alg,22.0,22,22,200
+"RSA-2048 + ML-DSA-44",hibrido,folha,ext_alt_assinatura,2438.0,2438,2438,200
+"RSA-2048 + ML-DSA-44",hibrido,cadeia_tls,der,9573.0,9571,9575,200
+"RSA-2048 + ML-DSA-44",hibrido,cadeia_completa,der,14239.5,14237,14242,200
+"RSA-3072 + ML-DSA-65",classico,raiz,der,1111.6,1111,1112,200
+"RSA-3072 + ML-DSA-65",classico,raiz,pem,1562.0,1562,1562,200
+"RSA-3072 + ML-DSA-65",classico,raiz,tbs,703.6,703,704,200
+"RSA-3072 + ML-DSA-65",classico,raiz,spki_classica,422.0,422,422,200
+"RSA-3072 + ML-DSA-65",classico,raiz,assinatura_classica,384.0,384,384,200
+"RSA-3072 + ML-DSA-65",classico,raiz,ext_alt_spki,0.0,0,0,200
+"RSA-3072 + ML-DSA-65",classico,raiz,ext_alt_alg,0.0,0,0,200
+"RSA-3072 + ML-DSA-65",classico,raiz,ext_alt_assinatura,0.0,0,0,200
+"RSA-3072 + ML-DSA-65",classico,intermediaria,der,1197.0,1196,1198,200
+"RSA-3072 + ML-DSA-65",classico,intermediaria,pem,1676.1,1675,1679,200
+"RSA-3072 + ML-DSA-65",classico,intermediaria,tbs,789.0,788,790,200
+"RSA-3072 + ML-DSA-65",classico,intermediaria,spki_classica,422.0,422,422,200
+"RSA-3072 + ML-DSA-65",classico,intermediaria,assinatura_classica,384.0,384,384,200
+"RSA-3072 + ML-DSA-65",classico,intermediaria,ext_alt_spki,0.0,0,0,200
+"RSA-3072 + ML-DSA-65",classico,intermediaria,ext_alt_alg,0.0,0,0,200
+"RSA-3072 + ML-DSA-65",classico,intermediaria,ext_alt_assinatura,0.0,0,0,200
+"RSA-3072 + ML-DSA-65",classico,folha,der,1270.0,1269,1271,200
+"RSA-3072 + ML-DSA-65",classico,folha,pem,1775.9,1773,1777,200
+"RSA-3072 + ML-DSA-65",classico,folha,tbs,862.0,861,863,200
+"RSA-3072 + ML-DSA-65",classico,folha,spki_classica,422.0,422,422,200
+"RSA-3072 + ML-DSA-65",classico,folha,assinatura_classica,384.0,384,384,200
+"RSA-3072 + ML-DSA-65",classico,folha,ext_alt_spki,0.0,0,0,200
+"RSA-3072 + ML-DSA-65",classico,folha,ext_alt_alg,0.0,0,0,200
+"RSA-3072 + ML-DSA-65",classico,folha,ext_alt_assinatura,0.0,0,0,200
+"RSA-3072 + ML-DSA-65",classico,cadeia_tls,der,2467.0,2465,2469,200
+"RSA-3072 + ML-DSA-65",classico,cadeia_completa,der,3578.6,3576,3581,200
+"RSA-3072 + ML-DSA-65",hibrido,raiz,der,6451.5,6451,6452,200
+"RSA-3072 + ML-DSA-65",hibrido,raiz,pem,8793.0,8793,8793,200
+"RSA-3072 + ML-DSA-65",hibrido,raiz,tbs,6043.5,6043,6044,200
+"RSA-3072 + ML-DSA-65",hibrido,raiz,spki_classica,422.0,422,422,200
+"RSA-3072 + ML-DSA-65",hibrido,raiz,assinatura_classica,384.0,384,384,200
+"RSA-3072 + ML-DSA-65",hibrido,raiz,ext_alt_spki,1987.0,1987,1987,200
+"RSA-3072 + ML-DSA-65",hibrido,raiz,ext_alt_alg,22.0,22,22,200
+"RSA-3072 + ML-DSA-65",hibrido,raiz,ext_alt_assinatura,3327.0,3327,3327,200
+"RSA-3072 + ML-DSA-65",hibrido,intermediaria,der,6535.1,6534,6536,200
+"RSA-3072 + ML-DSA-65",hibrido,intermediaria,pem,8906.2,8903,8907,200
+"RSA-3072 + ML-DSA-65",hibrido,intermediaria,tbs,6127.1,6126,6128,200
+"RSA-3072 + ML-DSA-65",hibrido,intermediaria,spki_classica,422.0,422,422,200
+"RSA-3072 + ML-DSA-65",hibrido,intermediaria,assinatura_classica,384.0,384,384,200
+"RSA-3072 + ML-DSA-65",hibrido,intermediaria,ext_alt_spki,1987.0,1987,1987,200
+"RSA-3072 + ML-DSA-65",hibrido,intermediaria,ext_alt_alg,22.0,22,22,200
+"RSA-3072 + ML-DSA-65",hibrido,intermediaria,ext_alt_assinatura,3327.0,3327,3327,200
+"RSA-3072 + ML-DSA-65",hibrido,folha,der,6608.0,6607,6609,200
+"RSA-3072 + ML-DSA-65",hibrido,folha,pem,9004.0,9004,9004,200
+"RSA-3072 + ML-DSA-65",hibrido,folha,tbs,6200.0,6199,6201,200
+"RSA-3072 + ML-DSA-65",hibrido,folha,spki_classica,422.0,422,422,200
+"RSA-3072 + ML-DSA-65",hibrido,folha,assinatura_classica,384.0,384,384,200
+"RSA-3072 + ML-DSA-65",hibrido,folha,ext_alt_spki,1987.0,1987,1987,200
+"RSA-3072 + ML-DSA-65",hibrido,folha,ext_alt_alg,22.0,22,22,200
+"RSA-3072 + ML-DSA-65",hibrido,folha,ext_alt_assinatura,3327.0,3327,3327,200
+"RSA-3072 + ML-DSA-65",hibrido,cadeia_tls,der,13143.1,13141,13145,200
+"RSA-3072 + ML-DSA-65",hibrido,cadeia_completa,der,19594.7,19592,19597,200

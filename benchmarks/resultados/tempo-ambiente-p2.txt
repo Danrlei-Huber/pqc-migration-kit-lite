@@ -1,0 +1,9 @@
+data: 2026-12-10T02:38:52.890026986-03:00
+parametros: processo=2, n=1000, warmup=200, nChaves=300
+java: 21.0.11 (OpenJDK 64-Bit Server VM 21.0.11+10-LTS)
+jvm args: [-Xms1g, -Xmx1g]
+so: Linux 6.18.33.2-microsoft-standard-WSL2 amd64
+cpu: 12th Gen Intel(R) Core(TM) i7-12650H
+nucleos logicos: 16
+heap max: 1024 MiB
+provedor: BC 1.84
