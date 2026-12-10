@@ -1,0 +1,73 @@
+# pqc-migration-kit-lite
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+.mvn/wrapper/maven-wrapper.jar
+
+# Java
+*.class
+*.jar
+hs_err_pid*.log
+replay_pid*.log
+*.hprof
+
+# IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.vscode/
+*.code-workspace
+.project
+.classpath
+.settings/
+.factorypath
+.sts4-cache/
+nbproject/
+nbbuild/
+nbdist/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+*.swo
+
+# Ferramentas locais (Node usado para gerar os diagramas, Claude Code)
+node_modules/
+.claude/settings.local.json
+
+# Segredos
+.env
+.env.*
+credentials.json
+secrets.json
+
+# Chaves privadas
+# Os artefatos dos testes funcionais (testes-funcionais/saidas/) são versionados
+# como evidência citada em docs/: relatório, log, certificados, CSRs, chaves
+# públicas e assinaturas. As chaves privadas geradas pelos testes ficam de fora,
+# mesmo sendo descartáveis, para que nenhuma chave privada entre no repositório.
+*private-key*.pem
+*.key
+*.p8
+*.pkcs8
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.bks
+
+# Mantidos apenas localmente
+docs/
+testes-funcionais/
