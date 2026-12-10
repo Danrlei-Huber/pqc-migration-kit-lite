@@ -80,13 +80,6 @@ The API is smaller, so code written for the full version may need small changes:
 - **Quieter logging.** Normal operations log at `FINE` and failed checks at `WARNING`. Nothing
   logs at `INFO`.
 
-## Documentation
-
-Detailed documentation (in Portuguese) is in [`docs/`](docs/README.md): one document per feature
-(how to use it, internal sequence diagram, and the real execution recorded by the functional
-tests), one per module (how it is implemented), the theoretical background and known
-limitations, and how to run the functional tests.
-
 ## Build
 
 ```bash

@@ -54,10 +54,8 @@ credentials.json
 secrets.json
 
 # Chaves privadas
-# Os artefatos dos testes funcionais (testes-funcionais/saidas/) são versionados
-# como evidência citada em docs/: relatório, log, certificados, CSRs, chaves
-# públicas e assinaturas. As chaves privadas geradas pelos testes ficam de fora,
-# mesmo sendo descartáveis, para que nenhuma chave privada entre no repositório.
+# Nenhuma chave privada entra no repositório, nem as descartáveis geradas
+# em testes.
 *private-key*.pem
 *.key
 *.p8
